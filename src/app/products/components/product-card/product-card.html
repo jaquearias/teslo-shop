@@ -1,0 +1,16 @@
+<div class="card bg-base-100 shadow-sm animate-fade-in" >
+  <figure>
+    <img
+      [src]="product().images | productImage"
+      [alt]="product().title" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title text-accent text-lg line-clamp-1"> {{ product().title }} </h2>
+    <p class="line-clamp-2">{{ product().description }}</p>
+    <div class="card-actions justify-end">
+      <a [routerLink]="['/product', product().slug]" class="link link-accent">
+        Ver producto
+      </a>
+    </div>
+  </div>
+</div>
